@@ -1,0 +1,29 @@
+{
+    "model_name": "Titanic XGBoost",
+    "version": "v1",
+    "algorithm": "XGBoost",
+    "target": "Survived",
+    "features": [
+        "Pclass",
+        "Sex",
+        "Age",
+        "SibSp",
+        "Parch",
+        "Fare",
+        "Embarked"
+    ],
+    "best_cv_f1": 0.7581,
+    "test_metrics": {
+        "accuracy": 0.7989,
+        "precision": 0.7797,
+        "recall": 0.6667,
+        "f1_score": 0.7188,
+        "roc_auc": 0.8264
+    },
+    "dependencies": {
+        "scikit-learn": "1.9.1",
+        "xgboost": "3.4.1",
+        "pandas": "3.1.2",
+        "joblib": "1.6.0"
+    }
+}
